@@ -11,6 +11,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:4rem}
 body{background:var(--nero);color:var(--avorio);font:400 1.0625rem/1.7 Lato,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60vw 50vh at 86% 6%,rgba(201,164,92,.13),transparent 55%),radial-gradient(55vw 55vh at 8% 94%,rgba(201,164,92,.10),transparent 55%)}
 h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15}
 a{color:var(--oro)}
 img{display:block;max-width:100%}
@@ -47,10 +48,10 @@ footer p{max-width:760px;margin:0 auto .8rem}
  nav a:not(:first-child){display:none}
  header strong{font-size:1rem}
  .info{flex-direction:column}
- .barra{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9;background:var(--nero);border-top:1px solid var(--oro)}
- .barra a{padding:1rem;text-align:center;text-decoration:none;font-weight:700}
+ .barra{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;position:fixed;inset:auto 0 0;z-index:9;padding:.6rem .7rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(14,12,10,.95);border-top:1px solid var(--linea)}
+ .barra a{padding:.85rem;text-align:center;text-decoration:none;font-weight:700;border:1px solid var(--oro);border-radius:999px;color:var(--oro)}
  .barra a:first-child{background:var(--oro);color:var(--nero)}
- body{padding-bottom:3.7rem}
+ body{padding-bottom:4.5rem}
 }
 </style>
 </head>

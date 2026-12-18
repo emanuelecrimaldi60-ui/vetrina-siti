@@ -41,6 +41,8 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--text); font: 300 17px/1.75 var(--sans); font-variant-numeric: lining-nums; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(60vw 50vh at 86% 6%, rgba(193,154,91,.14), transparent 55%), radial-gradient(55vw 55vh at 8% 94%, rgba(193,154,91,.10), transparent 55%); }
+[data-style='light'] body::before { background: radial-gradient(60vw 50vh at 86% 6%, rgba(138,90,43,.07), transparent 55%), radial-gradient(55vw 55vh at 8% 94%, rgba(138,90,43,.05), transparent 55%); }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
@@ -107,8 +109,9 @@ footer .brand { color: var(--text); margin-bottom: .5rem; display: flex; align-i
   body { padding-bottom: calc(3.6rem + env(safe-area-inset-bottom)); }
   .nav { position: static; background: none; border: none; padding: 1rem 1.5rem; }
   .nav nav { display: none; }
-  .callbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; z-index: 10; inset: auto 0 0; background: var(--bg); border-top: 1px solid var(--accent); padding-bottom: env(safe-area-inset-bottom); }
-  .callbar a { display: grid; place-items: center; min-height: 3.6rem; font-size: .76rem; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; }
+  .callbar { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; position: fixed; z-index: 10; inset: auto 0 0; background: rgba(18, 16, 14, .95); border-top: 1px solid var(--rule); padding: .6rem .7rem calc(.6rem + env(safe-area-inset-bottom)); }
+  [data-style='light'] .callbar { background: rgba(247, 243, 236, .95); }
+  .callbar a { display: grid; place-items: center; min-height: 3rem; font-size: .76rem; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); }
   .callbar a:first-child { background: var(--accent); color: var(--bg); }
 }
 
