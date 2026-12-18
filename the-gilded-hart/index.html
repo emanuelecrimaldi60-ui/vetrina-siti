@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-style="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Gilded Hart | An upscale pub and restaurant</title>
+<meta name="description" content="An upscale pub with refined dining and carefully curated drinks. Located in the heart of the village.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Gilded Hart">
+<meta property="og:description" content="An upscale pub with refined dining and carefully curated drinks.">
+<meta property="og:site_name" content="The Gilded Hart">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Gilded Hart">
+<meta name="twitter:description" content="An upscale pub with refined dining and carefully curated drinks.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%23c19a5b'>🦌</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"The Gilded Hart","description":"An upscale pub with refined dining and carefully curated drinks.","address":"42 Market Square, The Village","telephone":"+44 7700 000000","email":"reservations@thegildedheart.co.uk","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"12:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"12:00","closes":"01:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"12:00","closes":"22:00"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #12100e;
+  --accent: #c19a5b;
+  --text: #ece5d8;
+  --muted: #a89f91;
+  --rule: rgba(236, 229, 216, .14);
+  --surface: rgba(255, 255, 255, .02);
+  --hero-shade: radial-gradient(ellipse 75% 46% at 50% 52%, rgba(10, 8, 6, .6), transparent), linear-gradient(rgba(10, 8, 6, .6), rgba(10, 8, 6, .35) 45%, var(--bg));
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Jost', system-ui, sans-serif;
+}
+[data-style='light'] {
+  --bg: #f7f3ec;
+  --accent: #8a5a2b;
+  --text: #2a241d;
+  --muted: #6c6357;
+  --rule: rgba(42, 36, 29, .16);
+  --surface: rgba(255, 255, 255, .55);
+  --hero-shade: radial-gradient(ellipse 70% 34% at 50% 52%, rgba(247, 243, 236, .88) 40%, transparent), linear-gradient(rgba(247, 243, 236, .85), rgba(247, 243, 236, .12) 28%, rgba(247, 243, 236, .12) 70%, var(--bg));
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 300 17px/1.75 var(--sans); font-variant-numeric: lining-nums; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.1; text-wrap: balance; }
+h2 { font-size: clamp(2.4rem, 5vw, 3.8rem); margin-bottom: 1.5rem; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: clamp(4.5rem, 10vw, 9rem) 1.5rem; }
+.center { text-align: center; }
+.eyebrow { color: var(--accent); font-size: .72rem; font-weight: 500; letter-spacing: .34em; text-transform: uppercase; margin-bottom: 1.1rem; }
+
+.nav { position: fixed; z-index: 20; inset: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .8rem; padding: 1.6rem clamp(1.5rem, 5vw, 4rem); background: rgba(18, 16, 14, 0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+[data-style='light'] .nav { background: rgba(247, 243, 236, 0.95); }
+.brand { font-family: var(--serif); font-size: 1.45rem; letter-spacing: .04em; display: flex; align-items: center; gap: .8rem; }
+.logo { height: 44px; width: auto; min-width: 44px; display: grid; place-items: center; font-size: 2rem; }
+.nav nav { display: flex; gap: 2rem; font-size: .75rem; letter-spacing: .26em; text-transform: uppercase; }
+.theme-toggle { position: relative; width: 48px; height: 24px; border: 1px solid var(--accent); border-radius: 12px; background: transparent; cursor: pointer; display: flex; align-items: center; padding: 0 4px; }
+.theme-toggle::after { content: '☀️'; font-size: 12px; transition: all .3s; }
+[data-style='light'] .theme-toggle::after { content: '🌙'; }
+
+.hero { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 7rem 1.5rem 5rem; margin-top: 60px;
+  background: var(--hero-shade), linear-gradient(135deg, #2d2416 0%, #1a1611 100%); text-shadow: 0 2px 24px rgba(0, 0, 0, .55); }
+[data-style='light'] .hero { background: var(--hero-shade), linear-gradient(135deg, #e8dfd5 0%, #f4ede5 100%); text-shadow: none; }
+.hero h1 { font-size: clamp(3.2rem, 10vw, 7.5rem); }
+.tagline { font: italic 400 clamp(1.3rem, 2.6vw, 1.9rem)/1.4 var(--serif); margin: 1.4rem auto 2.8rem; max-width: 34ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+.button { display: inline-block; border: 1px solid var(--accent); padding: .95rem 2.1rem; font-size: .72rem; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; transition: background .3s, color .3s; cursor: pointer; background: transparent; color: inherit; }
+.button:hover, .button.solid { background: var(--accent); color: var(--bg); }
+.button.solid:hover { background: transparent; color: var(--accent); }
+
+.story { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(3rem, 7vw, 6rem); align-items: center; }
+.story p:not(.eyebrow) { color: var(--muted); margin-bottom: 1.2rem; }
+.framed { width: 100%; aspect-ratio: 4 / 5; background: linear-gradient(135deg, #3a3228 0%, #2d2416 100%); outline: 1px solid var(--accent); outline-offset: 14px; display: grid; place-items: center; font-size: 4rem; }
+[data-style='light'] .framed { background: linear-gradient(135deg, #e8dfd5 0%, #f4ede5 100%); }
+
+.menu { border-block: 1px solid var(--rule); background: var(--surface); }
+.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 4rem 5rem; margin-top: 2rem; }
+.course h3 { font-size: 2rem; font-style: italic; color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: .8rem; margin-bottom: 1.4rem; }
+.note { color: var(--muted); font-size: .9rem; margin-bottom: 1.4rem; }
+.course ul { list-style: none; }
+.course li { margin-bottom: 1.6rem; }
+.line { display: flex; align-items: baseline; gap: .7rem; }
+.dish { font: 500 1.4rem/1.3 var(--serif); }
+.dots { flex: 1; min-width: 1.5rem; border-bottom: 1px dotted var(--rule); }
+.price { font: 400 1.3rem var(--serif); color: var(--accent); white-space: nowrap; }
+.course li p { color: var(--muted); font-size: .92rem; max-width: 46ch; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 6px; padding: 6px; }
+.gallery figure { position: relative; overflow: hidden; aspect-ratio: 4 / 5; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; background: linear-gradient(135deg, #3a3228 0%, #2d2416 100%); transition: transform 1.2s ease; display: grid; place-items: center; }
+[data-style='light'] .gallery img { background: linear-gradient(135deg, #e8ddf5 0%, #f4ede5 100%); }
+.gallery figure:hover img { transform: scale(1.05); }
+.gallery figcaption { position: absolute; inset: auto 0 0; padding: 3rem 1.5rem 1.2rem; background: linear-gradient(transparent, rgba(0, 0, 0, .75)); font: italic 1.2rem var(--serif); color: #f4eee2; }
+
+.visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 4rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 1rem 0; border-bottom: 1px solid var(--rule); text-align: left; font-weight: 300; }
+td { text-align: right; color: var(--muted); }
+address { font: normal 1.9rem/1.35 var(--serif); margin-bottom: 1rem; }
+.visit .button { margin-top: 1.8rem; }
+footer { border-top: 1px solid var(--rule); text-align: center; padding: 3.5rem 1.5rem; color: var(--muted); font-size: .85rem; }
+footer .brand { color: var(--text); margin-bottom: .5rem; display: flex; align-items: center; justify-content: center; gap: .6rem; }
+
+.callbar { display: none; }
+@media (max-width: 700px) {
+  body { padding-bottom: calc(3.6rem + env(safe-area-inset-bottom)); }
+  .nav { position: static; background: none; border: none; padding: 1rem 1.5rem; }
+  .nav nav { display: none; }
+  .callbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; z-index: 10; inset: auto 0 0; background: var(--bg); border-top: 1px solid var(--accent); padding-bottom: env(safe-area-inset-bottom); }
+  .callbar a { display: grid; place-items: center; min-height: 3.6rem; font-size: .76rem; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; }
+  .callbar a:first-child { background: var(--accent); color: var(--bg); }
+}
+
+.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s ease, transform .9s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+.price, address { font-variant-numeric: lining-nums; }
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><div class="logo">🦌</div><span>The Gilded Hart</span></a>
+  <nav><a href="#story">Story</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Est. 1992</p>
+      <h1>The Gilded Hart</h1>
+      <p class="tagline">An upscale pub with refined dining and carefully curated drinks</p>
+      <div class="actions"><a class="button solid" href="tel:+447700000000">Reserve a table</a><a class="button" href="#menu">View the menu</a></div>
+    </div>
+  </section>
+
+  <section class="story wrap" id="story">
+    <div class="reveal">
+      <p class="eyebrow">Our house</p>
+      <h2>Elegant dining in a welcoming pub atmosphere</h2>
+      <p>The Gilded Hart has earned its reputation as the village's finest establishment for an evening out. We combine the warmth and character of a traditional pub with the refinement and care of fine dining.</p><p>Our kitchen sources from the finest local producers, and our bar features an exceptional selection of wines, spirits, and craft ales chosen with meticulous attention to quality.</p>
+    </div>
+    <div class="reveal framed">🍷</div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <p class="eyebrow center">From the kitchen</p>
+      <h2 class="center">The Menu</h2>
+      <div class="courses">
+      <div class="course reveal">
+        <h3>To begin</h3>
+        <ul>
+          <li>
+            <div class="line"><span class="dish">Pan-seared scallops</span><span class="dots"></span><span class="price">£14</span></div>
+            <p>Brown butter, crispy sage, lemon foam</p>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Foie gras terrine</span><span class="dots"></span><span class="price">£16</span></div>
+            <p>Spiced brioche, fig and port reduction</p>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Wild mushroom bisque</span><span class="dots"></span><span class="price">£9</span></div>
+            <p>Truffle oil, toasted croutons</p>
+          </li>
+        </ul>
+      </div>
+      <div class="course reveal">
+        <h3>Mains</h3>
+        <ul>
+          <li>
+            <div class="line"><span class="dish">Dry-aged ribeye</span><span class="dots"></span><span class="price">£38</span></div>
+            <p>Pommes Anna, béarnaise, wild mushrooms</p>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Pan-roasted halibut</span><span class="dots"></span><span class="price">£32</span></div>
+            <p>Champagne beurre blanc, asparagus, caviar</p>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Venison Wellington</span><span class="dots"></span><span class="price">£36</span></div>
+            <p>Mushroom duxelles, red wine jus, root vegetables</p>
+          </li>
+        </ul>
+      </div>
+      <div class="course reveal">
+        <h3>Desserts</h3>
+        <ul>
+          <li>
+            <div class="line"><span class="dish">Dark chocolate soufflé</span><span class="dots"></span><span class="price">£9</span></div>
+            <p>Grand Marnier sauce, vanilla ice cream</p>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Lemon posset</span><span class="dots"></span><span class="price">£8</span></div>
+            <p>Shortbread biscuit, candied zest</p>
+          </li>
+        </ul>
+      </div>
+      <div class="course reveal">
+        <h3>From the bar</h3>
+        <p class="note">Our sommelier selects the finest wines, local gins, and whiskeys.</p>
+        <ul>
+          <li>
+            <div class="line"><span class="dish">House wine selection</span><span class="dots"></span><span class="price">£8–28</span></div>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Craft spirit cocktails</span><span class="dots"></span><span class="price">£13–16</span></div>
+          </li>
+          <li>
+            <div class="line"><span class="dish">Curated ale selection</span><span class="dots"></span><span class="price">£5.50–8</span></div>
+          </li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Gallery">
+    <figure class="reveal"><img src="" alt="From the kitchen"><figcaption>Fine dining</figcaption></figure>
+    <figure class="reveal"><img src="" alt="At the bar"><figcaption>Premium selection</figcaption></figure>
+    <figure class="reveal"><img src="" alt="Private dining"><figcaption>Elegant atmosphere</figcaption></figure>
+  </section>
+
+  <section class="visit wrap" id="visit">
+    <div class="reveal">
+      <p class="eyebrow">Opening hours</p>
+      <table><tr><th scope="row">Monday to Thursday</th><td>12:00 – 23:00</td></tr><tr><th scope="row">Friday and Saturday</th><td>12:00 – 01:00</td></tr><tr><th scope="row">Sunday</th><td>12:00 – 22:00</td></tr></table>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Find us</p>
+      <address>42 Market Square, The Village</address>
+      <p><a href="tel:+447700000000">+44 7700 000000</a><br><a href="mailto:reservations@thegildedheart.co.uk">reservations@thegildedheart.co.uk</a></p>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&query=The%20Gilded%20Hart%2C%2042%20Market%20Square" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="brand"><div class="logo">🦌</div><span>The Gilded Hart</span></p>
+  <p>42 Market Square, The Village</p>
+</footer>
+
+<nav class="callbar" aria-label="Quick contact"><a href="tel:+447700000000">Call</a><a href="https://www.google.com/maps/search/?api=1&query=The%20Gilded%20Hart%2C%2042%20Market%20Square" target="_blank" rel="noopener">Directions</a></nav>
+
+<script>
+// Dark/Light mode toggle
+const themeToggle = document.getElementById('themeToggle');
+const html = document.documentElement;
+
+// Check for saved theme preference or default to dark
+const savedTheme = localStorage.getItem('theme') || 'dark';
+html.setAttribute('data-style', savedTheme);
+
+themeToggle.addEventListener('click', () => {
+  const currentTheme = html.getAttribute('data-style');
+  const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-style', newTheme);
+  localStorage.setItem('theme', newTheme);
+});
+
+// Scroll reveal animation
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+}
+</script>
+</body>
+</html>

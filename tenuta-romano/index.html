@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tenuta Romano · Ristorante e braceria a Saviano (demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nero:#0e0c0a;--avorio:#f1e9da;--oro:#c9a45c;--linea:rgba(201,164,92,.3)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--nero);color:var(--avorio);font:400 1.0625rem/1.7 Lato,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15}
+a{color:var(--oro)}
+img{display:block;max-width:100%}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem clamp(1rem,4vw,3rem);background:rgba(14,12,10,.92);border-bottom:1px solid var(--linea)}
+header strong{font:600 1.15rem 'Playfair Display',Georgia,serif;color:var(--oro)}
+nav{display:flex;gap:1.6rem;font-size:.9rem}
+nav a{color:var(--avorio);text-decoration:none}
+.hero{min-height:82vh;min-height:82svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:6rem clamp(1.25rem,6vw,6rem) 3rem;background:linear-gradient(90deg,rgba(14,12,10,.85),rgba(14,12,10,.25)),linear-gradient(0deg,var(--nero),transparent 45%),url('images/hero.jpg') center/cover no-repeat}
+.hero p.occhiello{color:var(--oro);font:italic 400 1.25rem 'Playfair Display',Georgia,serif}
+.hero h1{font-size:clamp(2.6rem,8vw,6rem);max-width:12ch;margin:.3rem 0 1.5rem;text-shadow:0 2px 18px #000}
+.btn{display:inline-block;background:var(--oro);color:var(--nero);font-weight:700;text-decoration:none;padding:.95rem 2.2rem}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2.5rem;padding:1.2rem;border-block:1px solid var(--linea);text-align:center;font-size:.95rem}
+section{max-width:1100px;margin:0 auto;padding:clamp(3.5rem,8vw,6.5rem) 1.25rem}
+h2{color:var(--oro);font-size:clamp(2rem,4vw,3rem);margin-bottom:1.25rem}
+h3{font-size:1.4rem;color:var(--oro);margin-bottom:.8rem}
+.storia{max-width:720px;text-align:center}
+.storia p{font-size:1.2rem}
+.sociale{margin-top:1.5rem;color:var(--oro)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2.5rem 4rem;margin-top:2rem}
+.menu ul{list-style:none}
+.menu li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--linea)}
+.menu li b{font-weight:400;color:var(--oro);white-space:nowrap}
+.nota{font-size:.85rem;opacity:.75;margin-top:.75rem}
+.galleria{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:1rem}
+.galleria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.visita{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:3rem}
+dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:.6rem 0;border-bottom:1px solid var(--linea)}
+iframe{width:100%;height:100%;min-height:340px;border:1px solid var(--linea)}
+footer{border-top:1px solid var(--linea);padding:2.5rem 1.25rem;text-align:center;font-size:.85rem}
+footer p{max-width:760px;margin:0 auto .8rem}
+.demo{color:var(--oro);font-weight:700}
+.barra{display:none}
+@media(max-width:700px){
+ nav a:not(:first-child){display:none}
+ header strong{font-size:1rem}
+ .info{flex-direction:column}
+ .barra{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9;background:var(--nero);border-top:1px solid var(--oro)}
+ .barra a{padding:1rem;text-align:center;text-decoration:none;font-weight:700}
+ .barra a:first-child{background:var(--oro);color:var(--nero)}
+ body{padding-bottom:3.7rem}
+}
+</style>
+</head>
+<body>
+<header><strong>Tenuta Romano</strong><nav><a href="#menu">Menù</a><a href="#storia">Il locale</a><a href="#visita">Orari e mappa</a></nav></header>
+<main>
+<div class="hero">
+ <p class="occhiello">Carne alla brace a Saviano</p>
+ <h1>Tenuta Romano</h1>
+ <a class="btn" href="tel:+393276265382">Chiama per prenotare</a>
+</div>
+<div class="info">
+ <span><a href="https://www.google.com/maps/search/?api=1&query=Tenuta%20Romano%2C%20Via%20Sparacisti%2C%204%20-%2080039%20Saviano%20(NA)" rel="noopener">Via Sparacisti, 4 - 80039 Saviano (NA)</a></span>
+ <span>Tel. <a href="tel:+393276265382">327 6265382</a></span>
+ <span><a href="#visita">Mar-Dom 12:00-16:00 · 17:00-23:45</a> (da confermare)</span>
+</div>
+<section class="storia" id="storia"><h2>Ristorante e braceria</h2><p>Cucina campana e grigliate di carne in Via Sparacisti: tavolate di famiglia, ricorrenze e feste. Storia del locale e anno di apertura: DA CONFERMARE.</p><p class="sociale">4,5 / 5 su Google (140 valutazioni, dato riportato da Restaurant Guru)</p></section>
+<section id="menu"><h2>Dalle parole dei clienti</h2><p class="nota">Piatti citati nelle recensioni pubbliche. Menù completo e prezzi: DA CONFERMARE.</p>
+ <div class="menu"><div><h3>Antipasti</h3><ul><li><span>Antipasto della casa</span><b></b></li><li><span>Cuoppo di fritture</span><b></b></li></ul></div><div><h3>Primi</h3><ul><li><span>Candele con cipolla e ragù</span><b></b></li><li><span>Pasta alla genovese</span><b></b></li><li><span>Minestra maritata</span><b></b></li></ul></div><div><h3>Dalla brace</h3><ul><li><span>Grigliata di carne</span><b></b></li><li><span>Tagliata di manzo</span><b></b></li></ul></div></div>
+</section>
+<section>
+ <div class="galleria"><img src="images/brace.webp" alt="Costine sulla brace" loading="lazy"><img src="images/sala.webp" alt="Tavolo in legno con candela in una sala la sera" loading="lazy"></div>
+ <p class="nota">Foto d'archivio a scopo illustrativo: non ritraggono il locale né i suoi piatti.</p>
+</section>
+<section id="visita"><h2>Vieni a trovarci</h2>
+ <div class="visita">
+  <div>
+   <dl><div><dt>Lunedì</dt><dd>DA CONFERMARE</dd></div><div><dt>Martedì - Domenica</dt><dd>12:00-16:00 · 17:00-23:45</dd></div></dl><p class="nota">Da confermare: una fonte indica chiusura alle 23:00 e nessun orario il lunedì; un'altra lo dà aperto anche il lunedì.</p>
+   <p style="margin-top:1.5rem">Via Sparacisti, 4 - 80039 Saviano (NA)<br>Tel. <a href="tel:+393276265382">327 6265382</a> · altro numero segnalato <a href="tel:+393283052690">328 305 2690</a><br>Email: DA CONFERMARE</p><p class="nota">Da confermare: altre due fonti riportano 328 305 2690.</p>
+   <p style="margin-top:1rem"><a href="https://www.google.com/maps/search/?api=1&query=Tenuta%20Romano%2C%20Via%20Sparacisti%2C%204%20-%2080039%20Saviano%20(NA)" rel="noopener">Indicazioni su Google Maps</a></p>
+  </div>
+  <iframe title="Mappa di Tenuta Romano" loading="lazy" src="https://www.google.com/maps?q=Tenuta%20Romano%2C%20Via%20Sparacisti%2C%204%20-%2080039%20Saviano%20(NA)&output=embed"></iframe>
+ </div>
+</section>
+</main>
+<footer>
+ <p class="demo">SITO DEMO non ufficiale, non pubblicato e non commissionato da Tenuta Romano.</p>
+ <p>Dati raccolti da fonti pubbliche il 16/12/2026, da confermare con il titolare.</p>
+ <p>Foto: <a href="https://commons.wikimedia.org/w/index.php?curid=6888947" rel="noopener">Frettie</a> (CC BY 3.0), <a href="https://www.rawpixel.com/image/6031827/grilling-meat-free-public-domain-cc0-photo" rel="noopener">rawpixel</a> (CC0 1.0), <a href="https://www.rawpixel.com/image/5944643/free-public-domain-cc0-photo" rel="noopener">rawpixel</a> (CC0 1.0). Ridimensionate o ritagliate.</p>
+</footer>
+<div class="barra"><a href="tel:+393276265382">Chiama</a><a href="https://www.google.com/maps/search/?api=1&query=Tenuta%20Romano%2C%20Via%20Sparacisti%2C%204%20-%2080039%20Saviano%20(NA)" rel="noopener">Indicazioni</a></div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pizzeria da Luigi · Pizzeria a Saviano (demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nero:#0e0c0a;--avorio:#f1e9da;--oro:#c9a45c;--linea:rgba(201,164,92,.3)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--nero);color:var(--avorio);font:400 1.0625rem/1.7 Lato,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15}
+a{color:var(--oro)}
+img{display:block;max-width:100%}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem clamp(1rem,4vw,3rem);background:rgba(14,12,10,.92);border-bottom:1px solid var(--linea)}
+header strong{font:600 1.15rem 'Playfair Display',Georgia,serif;color:var(--oro)}
+nav{display:flex;gap:1.6rem;font-size:.9rem}
+nav a{color:var(--avorio);text-decoration:none}
+.hero{min-height:82vh;min-height:82svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:6rem clamp(1.25rem,6vw,6rem) 3rem;background:linear-gradient(90deg,rgba(14,12,10,.85),rgba(14,12,10,.25)),linear-gradient(0deg,var(--nero),transparent 45%),url('images/hero.jpg') center/cover no-repeat}
+.hero p.occhiello{color:var(--oro);font:italic 400 1.25rem 'Playfair Display',Georgia,serif}
+.hero h1{font-size:clamp(2.6rem,8vw,6rem);max-width:12ch;margin:.3rem 0 1.5rem;text-shadow:0 2px 18px #000}
+.btn{display:inline-block;background:var(--oro);color:var(--nero);font-weight:700;text-decoration:none;padding:.95rem 2.2rem}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2.5rem;padding:1.2rem;border-block:1px solid var(--linea);text-align:center;font-size:.95rem}
+section{max-width:1100px;margin:0 auto;padding:clamp(3.5rem,8vw,6.5rem) 1.25rem}
+h2{color:var(--oro);font-size:clamp(2rem,4vw,3rem);margin-bottom:1.25rem}
+h3{font-size:1.4rem;color:var(--oro);margin-bottom:.8rem}
+.storia{max-width:720px;text-align:center}
+.storia p{font-size:1.2rem}
+.sociale{margin-top:1.5rem;color:var(--oro)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2.5rem 4rem;margin-top:2rem}
+.menu ul{list-style:none}
+.menu li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--linea)}
+.menu li b{font-weight:400;color:var(--oro);white-space:nowrap}
+.nota{font-size:.85rem;opacity:.75;margin-top:.75rem}
+.galleria{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:1rem}
+.galleria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.visita{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:3rem}
+dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:.6rem 0;border-bottom:1px solid var(--linea)}
+iframe{width:100%;height:100%;min-height:340px;border:1px solid var(--linea)}
+footer{border-top:1px solid var(--linea);padding:2.5rem 1.25rem;text-align:center;font-size:.85rem}
+footer p{max-width:760px;margin:0 auto .8rem}
+.demo{color:var(--oro);font-weight:700}
+.barra{display:none}
+@media(max-width:700px){
+ nav a:not(:first-child){display:none}
+ header strong{font-size:1rem}
+ .info{flex-direction:column}
+ .barra{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9;background:var(--nero);border-top:1px solid var(--oro)}
+ .barra a{padding:1rem;text-align:center;text-decoration:none;font-weight:700}
+ .barra a:first-child{background:var(--oro);color:var(--nero)}
+ body{padding-bottom:3.7rem}
+}
+</style>
+</head>
+<body>
+<header><strong>Pizzeria da Luigi</strong><nav><a href="#menu">Menù</a><a href="#storia">Il locale</a><a href="#visita">Orari e mappa</a></nav></header>
+<main>
+<div class="hero">
+ <p class="occhiello">La pizza della sera a Saviano</p>
+ <h1>Pizzeria da Luigi</h1>
+ <a class="btn" href="tel:+393311235903">Chiama per prenotare</a>
+</div>
+<div class="info">
+ <span><a href="https://www.google.com/maps/search/?api=1&query=Pizzeria%20da%20Luigi%2C%20Via%20Fressuriello%2C%2068%20-%2080039%20Saviano%20(NA)" rel="noopener">Via Fressuriello, 68 - 80039 Saviano (NA)</a></span>
+ <span>Tel. <a href="tel:+393311235903">331 1235903</a></span>
+ <span><a href="#visita">Mar-Dom dalle 18:00, lunedì chiuso</a> (da confermare)</span>
+</div>
+<section class="storia" id="storia"><h2>Pizzeria</h2><p>Pizzeria in Via Fressuriello, aperta la sera. Storia, forno e impasto della casa: DA CONFERMARE.</p></section>
+<section id="menu"><h2>Il menù</h2><p class="nota">Menù e prezzi non pubblicati online: DA CONFERMARE con il titolare.</p>
+ <div class="menu"><div><h3>Pizze</h3><ul><li><span>DA CONFERMARE</span><b></b></li></ul></div><div><h3>Fritti</h3><ul><li><span>DA CONFERMARE</span><b></b></li></ul></div><div><h3>Bevande</h3><ul><li><span>DA CONFERMARE</span><b></b></li></ul></div></div>
+</section>
+<section>
+ <div class="galleria"><img src="images/tavola.jpg" alt="Piatti e bicchieri pronti in sala" loading="lazy"><img src="images/sala.jpg" alt="Sala con forno a cupola e lampade" loading="lazy"></div>
+ <p class="nota">Foto d'archivio a scopo illustrativo: non ritraggono il locale né i suoi piatti.</p>
+</section>
+<section id="visita"><h2>Vieni a trovarci</h2>
+ <div class="visita">
+  <div>
+   <dl><div><dt>Lunedì</dt><dd>Chiuso</dd></div><div><dt>Martedì - Giovedì</dt><dd>18:00-23:00</dd></div><div><dt>Venerdì</dt><dd>18:00-00:00</dd></div><div><dt>Sabato</dt><dd>18:00-02:00</dd></div><div><dt>Domenica</dt><dd>18:00-00:00</dd></div></dl><p class="nota">Orari da una sola directory: da confermare.</p>
+   <p style="margin-top:1.5rem">Via Fressuriello, 68 - 80039 Saviano (NA)<br>Tel. <a href="tel:+393311235903">331 1235903</a><br>Email: DA CONFERMARE</p>
+   <p style="margin-top:1rem"><a href="https://www.google.com/maps/search/?api=1&query=Pizzeria%20da%20Luigi%2C%20Via%20Fressuriello%2C%2068%20-%2080039%20Saviano%20(NA)" rel="noopener">Indicazioni su Google Maps</a></p>
+  </div>
+  <iframe title="Mappa di Pizzeria da Luigi" loading="lazy" src="https://www.google.com/maps?q=Pizzeria%20da%20Luigi%2C%20Via%20Fressuriello%2C%2068%20-%2080039%20Saviano%20(NA)&output=embed"></iframe>
+ </div>
+</section>
+</main>
+<footer>
+ <p class="demo">SITO DEMO non ufficiale, non pubblicato e non commissionato da Pizzeria da Luigi.</p>
+ <p>Dati raccolti da fonti pubbliche il 16/12/2026, da confermare con il titolare.</p>
+ <p>Foto: <a href="https://commons.wikimedia.org/w/index.php?curid=127449072" rel="noopener">5igmund</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/w/index.php?curid=39882060" rel="noopener">Tony Webster</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/w/index.php?curid=39882054" rel="noopener">Tony Webster</a> (CC BY 2.0). Ridimensionate o ritagliate.</p>
+</footer>
+<div class="barra"><a href="tel:+393311235903">Chiama</a><a href="https://www.google.com/maps/search/?api=1&query=Pizzeria%20da%20Luigi%2C%20Via%20Fressuriello%2C%2068%20-%2080039%20Saviano%20(NA)" rel="noopener">Indicazioni</a></div>
+</body>
+</html>
